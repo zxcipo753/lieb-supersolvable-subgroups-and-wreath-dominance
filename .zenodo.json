@@ -2,7 +2,7 @@
   "resource_type": {"id": "publication-preprint"},
   "title": "Lieb's Permanental Dominance Conjecture for All Supersolvable Subgroups, Hereditary Wreath Transfer, and Non-Giant Primitive Tops",
   "publication_date": "2026-12-11",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "publisher": "Zenodo",
   "creators": [
     {
@@ -26,12 +26,12 @@
       "affiliations": []
     }
   ],
-  "description": "For every supersolvable subgroup of a symmetric group, in every degree, the permanent of a complex Hermitian positive semidefinite matrix bounds each vector state of every unitary representation. The proof transfers a block-diagonal kernel estimate through a permutation of the cells and establishes the needed local bounds for affine groups of prime degree and for the nine-point wreath action. In degrees five and seven the affine estimate gives a uniform additive gap on correlation matrices. For solvable groups the transfer reduces the problem to transitive actions of degree below 512. Every primitive top of degree at least 2^24 that excludes the alternating group satisfies the transfer criterion. For full wreath products the paper gives a quadratic sufficient condition for the trivial character, a two-block character equivalence and a fixed-rank bound. Orthogonal factors in cells of size two recover Chollet's permanent conjecture. A triple of homogeneous quadratics gives a counterexample to an unrestricted polynomial extension.",
+  "description": "For every supersolvable subgroup of a symmetric group, in every degree, the permanent of a complex Hermitian positive semidefinite matrix bounds each vector state of every unitary representation. The proof transfers a block-diagonal kernel estimate through a permutation of the cells and establishes the needed local bounds for affine groups of prime degree and for the nine-point wreath action. For solvable groups the transfer reduces the problem to transitive actions of degree below 512. For non-giant primitive tops (excluding A_b), combining the Liebeck–Saxl minimal-degree theorem, Maróti's order bound, transitivity and 4-transitive Mathieu bounds, and exact finite subset/product histograms establishes transfer for every degree b >= 874 at cell size a = 1 (giving absolute monomial dominance on singleton cells), b >= 451 at a = 2, b >= 208 at a = 5, b >= 19 at a = 80, and every b >= 5 at a >= 179. For full wreath products we prove a frame-operator induction closing 1 + a(b - 1) >= 2^(b - 1) (including S_3 wr S_4), an intransitive base color boost replacing a by s_* = prod(1 + a_nu) - 1 (yielding a logarithmic full-top threshold in growing color counts), a triangle-monomial matching threshold improving the one-color bound for all b >= 10, a quadratic trivial-character condition, a two-block character equivalence, and a fixed-rank bound. Orthogonal factors in cells of size two recover Chollet's permanent conjecture, an explicit rotated orthonormal pair establishes the sharp two-cell constant f(2) = 2 (with upper bounds for all a), and a triple of homogeneous quadratics refutes an unrestricted polynomial extension.",
   "rights": [{"id": "mit"}],
   "related_identifiers": [
     {
       "scheme": "url",
-      "identifier": "https://github.com/zxcipo753/lieb-supersolvable-subgroups-and-wreath-dominance",
+      "identifier": "https://github.com/zxcipo753/lieb-supersolvable-subgroups-and-wreath-dominance/releases/tag/v2.0.0",
       "relation_type": {"id": "issupplementto"}
     },
     {

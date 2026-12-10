@@ -46,14 +46,22 @@ correlated block kernels. The local estimates include an operator bound
 for the full nine-point group \(S_3\wr S_3\) and a quantitative absolute
 monomial bound for the affine groups of degrees five and seven.
 For solvable groups the same transfer reduces the problem to transitive
-actions of degree below \(512\). It also applies above every primitive
-top of degree at least \(2^{24}\) that does not contain the alternating
-group, subject only to the block-diagonal kernel test. For full wreath
-products we obtain a quadratic sufficient condition for the trivial
-character and a separate fixed-rank bound. Two orthogonal families of
-factors recover Chollet's conjecture exactly, while a counterexample for
-three homogeneous quadratics shows why the factorization into linear
-forms matters.
+actions of degree below \(512\). For non-giant primitive tops
+(\(A_b\not\le Q\)) we combine the Liebeck--Saxl minimal-degree theorem,
+Mar\'oti's order bound, and finite subset/product histograms to establish
+the transfer criterion for every degree \(b\ge874\) at cell size \(a=1\)
+(giving absolute monomial dominance on singleton cells), \(b\ge451\) at
+\(a=2\), \(b\ge208\) at \(a=5\), \(b\ge19\) at \(a=80\), and all
+\(b\ge5\) at \(a\ge179\). For full wreath products we obtain a quadratic
+sufficient condition for the trivial character, a frame-operator
+induction closing \(1+a(b-1)\ge2^{b-1}\), a triangle-monomial matching
+threshold improving the full-wreath transfer for all \(b\ge10\), an
+intransitive base color boost \(s_*=\prod_\nu(1+a_\nu)-1\) yielding a
+logarithmic threshold in growing color counts, and a separate fixed-rank
+bound. Two orthogonal families of factors recover Chollet's conjecture
+exactly, an explicit rotated orthonormal pair fixes the sharp general
+two-cell constant \(f(2)=2\), and a counterexample for three homogeneous
+quadratics shows why factorization into linear forms matters.
 \end{abstract}
 
 \section{Introduction}
@@ -148,11 +156,18 @@ Consequently \(\Prop\) for all solvable permutation groups reduces to
 \end{mainthm}
 
 \begin{mainthm}[Non-giant primitive tops]\label{thm:large}
-If \(Q\le S_b\) is primitive, \(A_b\not\le Q\), and \(b\ge2^{24}\),
-then \(T_2(Q)<1\). For every common cell size \(a\ge2\) the transfer
-in Theorem~\ref{thm:transfer} applies to every kernel satisfying
-\eqref{eq:BD}. On singleton cells one has the stronger conclusion
-\(\sum_{g\in Q}|f_A(g)|\le P\).
+Let \(Q\le S_b\) be a primitive permutation group with \(A_b\not\le Q\),
+and let \(H\le S_a\wr Q\) act on \(b\) cells of common size \(a\ge1\)
+with kernel \(B\) satisfying \eqref{eq:BD}. Then \(T_{a+1}(Q)\le1\), or
+the full-wreath criterion of Theorem~\ref{thm:wreath} holds, and hence
+\(X_{H,\rho,v}(A)\le P\) on all complex Hermitian positive semidefinite
+\(A\), whenever \((a,b)\) meets any threshold row of Table~\ref{tab:primtop};
+in particular for \(b\ge874\) at \(a=1\) (where singleton cells satisfy
+absolute monomial dominance \(\sum_{g\in Q}|f_A(g)|\le P\)), \(b\ge451\)
+at \(a=2\), \(b\ge208\) at \(a=5\), \(b\ge19\) at \(a=80\), and every
+\(b\ge5\) at \(a\ge179\). If the kernel preserves cell color classes of
+sizes \(a_1,\ldots,a_r\) (\(\sum a_\nu=a\)), the same pointwise transfer
+holds with \(a\) replaced by \(s_*=\prod_{\nu=1}^r(1+a_\nu)-1\).
 \end{mainthm}
 
 For equal cells put \(M(A)_{ij}=\per A_{B_i,B_j}\), using the indicated
@@ -169,8 +184,15 @@ different permanents. Write \(n=ab\), \(H_j=\sum_{i=1}^j1/i\),
 \begin{mainthm}[Full wreath products]\label{thm:wreath}
 For \(a\ge1,\ b\ge2\), the trivial character satisfies
 \(\per M(A)\le P\) whenever \(2^a-1\ge d_b\), and also whenever
-\(b=2,3\). For \(a\ge d_b\), \eqref{eq:BD} implies the vector-state
-comparison for every \(Q\le S_b\). For two cells, either homogeneous
+\(b=2,3\). For arbitrary \(Q\le S_b\), \eqref{eq:BD} implies the
+vector-state comparison whenever \(s_*\ge\min(\lceil d_b\rceil,s_b^\triangle)\)
+(with \(s_*=\prod_{\nu=1}^r(1+a_\nu)-1\) when the base preserves color
+classes of sizes \(a_1,\ldots,a_r\), and \(s_*=a\) in the one-color case;
+\(s_b^\triangle\) is defined in \eqref{eq:trithresh} for \(b\ge4\) and
+strictly improves \(\lceil d_b\rceil\) for all \(b\ge10\)). Moreover, for
+any \(L\le S_a\) with property \(\Prop\), if \(\Prop(L\wr S_{b-1})\)
+holds and \(1+a(b-1)\ge2^{b-1}\), then \(\Prop(L\wr S_b)\) holds (in
+particular \(\Prop(S_3\wr S_4)\) holds). For two cells, either homogeneous
 wreath character with a specified irreducible base character is dominant
 on all matrices exactly when the base character is dominant on all
 matrices. On matrices of rank at most \(r\ge1\), even the sum of the
@@ -181,7 +203,12 @@ absolute point monomials of \(S_a\wr S_b\) is bounded by \(P\) if
 This holds for \(r=2,\ a\ge2,\ b\ge7\), and eventually in \(b\) for
 each fixed \(r\) and \(a\ge2\).
 On two orthogonal families of factors the \(a=2\) comparison is
-equivalent to Chollet's Hadamard-product conjecture. For unrestricted
+equivalent to Chollet's Hadamard-product conjecture. For the general
+two-cell weight \(w_{12}\), the sharp constant \(f(a)\) in
+\(\per A_{B_1\cup B_2}\ge P_1P_2(1+f(a)w_{12}^2)\) satisfies
+\(f(2)=2\) and
+\(f(a)\le\min\bigl(3^{\lfloor a/2\rfloor}2^{a\bmod 2}-1,\;
+\binom{3a-1}{a}/\binom{2a-1}{a}-1\bigr)\). For unrestricted
 homogeneous degree-\(a\) polynomials the corresponding Gram permanent
 can exceed the squared product norm for every \(a\ge2,\ b\ge3\).
 \end{mainthm}
@@ -969,56 +996,118 @@ the direct sum of its matrix with an identity matrix.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:large}]
-We use two permutation-group estimates. For a primitive group of degree
-\(b\) excluding \(A_b\), the minimum number of moved points is at
-least \((\sqrt b-1)/2\) \cite{BabaiU,BabaiD}. By the order alternative
-of Mar\'oti \cite[Theorem 1.1]{Maroti}, apart from four Mathieu actions
-of degrees \(11,12,23,24\), either \(|Q|\le b^{1+\log_2 b}\) or the
-group embeds in \(S_m\wr S_l\) on \(l\)-tuples of \(k\)-subsets of
-\([m]\) and contains \(A_m^l\) in that action.
-
-In the order branch, \(m_2(g)\) is at least one third of the motion.
-Since \((2^h-1)^{-1}\le2^{1-h}\) for \(h\ge1\),
+We combine two classical permutation-group bounds by union of their
+exceptional families, avoiding any unstated family-specific order
+assumption. First, by the minimal-degree theorem of Liebeck and
+Saxl~\cite{LiebeckSaxl}, every finite primitive permutation group
+\(Q\le S_b\) with \(A_b\not\le Q\) either has minimal degree at least
+\(b/3\), or embeds into a wreath product \(S_m\wr S_l\) acting on
+\(l\)-tuples of \(k\)-subsets of \([m]\) with \(b=\binom{m}{k}^l\),
+\(1\le k\le m/2\), and \((k,l)\ne(1,1)\). Second, by Mar\'oti's order
+theorem~\cite[Theorem~1.1]{Maroti}, every primitive group \(Q\le S_b\)
+with \(A_b\not\le Q\) either embeds in such a subset/product action
+(containing \(A_m^l\)), or is one of the four Mathieu groups
+\(M_{11},M_{12},M_{23},M_{24}\) in their \(4\)-transitive actions (of
+orders \(7920,95040,10200960,244823040\)), or satisfies
 \[
- T_2(Q)\le 2b^{1+\log_2 b}2^{-(\sqrt b-1)/6}<1 .
+ |Q|\le U(b):=b\prod_{i=0}^{\lfloor\log_2 b\rfloor-1}(b-2^i).
 \]
-At \(x=\log_2 b=24\) the logarithm to base two of this bound is
-\(601-4095/6=-163/2\). For \(x\ge24\),
-\(2^{x/2}/[6x(x+1)+7]\) is increasing, by logarithmic differentiation
-(the logarithmic derivative of the denominator is at most \(2/x\)).
-This proves the strict comparison thereafter.
 
-In the product action set \(u=\binom mk,\ b=u^l,\ t=lm\). Complementing
-subsets lets us assume \(1\le k\le m/2\). The case \(k=l=1\) would
-contain \(A_b\). In all other cases \(t\le3\sqrt b\). Indeed for \(l=1\)
-use \(b\ge\binom m2\). For \(l\ge2\) use \(u\ge m\) and
-\(l m^{1-l/2}\le l\,2^{1-l/2}\le3\). The last expression is at
-most three at \(l=2,3\) and decreases thereafter.
+We treat the three resulting branches at transfer base \(d=a+1\) (or
+\(d=1+s_*\) in the color-preserving case of Section~\ref{sec:wall}).
+Table~\ref{tab:primtop} lists the certified threshold rows \((a,b_0(a))\)
+above which every branch passes; intermediate cell sizes inherit the
+preceding row by monotonicity in \(d\).
 
-A permutation moving coordinates fixes at most \(u^{l-1}\) tuples
-because the first subset determines all the others on its coordinate cycle.
-At least \(b/2\) tuples move. The abstract wreath product acts
-faithfully on \(t\) underlying letters, so all coordinate-moving
-elements together contribute at most \(2t^t2^{-b/6}\).
+\begin{table}[htbp]
+\centering
+\caption{Certified non-giant primitive top degree thresholds \(b_0(a)\).
+For every cell size \(a\) at least the row entry and every primitive
+\(Q\le S_b\) with \(A_b\not\le Q\) and \(b\ge b_0(a)\), either
+\(T_{a+1}(Q)\le1\) or the full-wreath criterion of
+Theorem~\ref{thm:wreath} holds.}
+\label{tab:primtop}
+\small
+\begin{tabular}{@{}rrrrrrrrrrrrrrrr@{}}
+\toprule
+\(a\ge\) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 15 & 31 & 63 & 80 & 179\\
+\midrule
+\(b\ge\) & 874 & 451 & 334 & 280 & 208 & 190 & 172 & 163 & 154 & 145 & 100 & 73 & 46 & 19 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
 
-For an element fixing the coordinates, let \(s_i\) be the number of
-letters moved in coordinate \(i\) and \(s=\sum s_i\). For a uniformly
-chosen \(k\)-subset, the expected number of its letters whose images
-leave it is \(s_i k(m-k)/(m(m-1))\). The count is at most \(k\) and
-is zero on a fixed subset. Thus the probability of movement is at
-least \(s_i/(2m)\). The largest \(s_i\) shows that at least \(bs/(2t)\)
-tuples move. On \(t\) letters there are at most
-\(\binom ts s!\le t^s\) permutations with support size \(s\), so the
-remaining nonidentity contribution is at most \(2\sum_{s\ge2}q^s\)
-with \(q=t2^{-b/(6t)}\).
+\paragraph{1. Normal branch.}
+Outside the subset/product and Mathieu exceptions, every nonidentity
+\(g\in Q\) moves at least \(b/3\) points, hence satisfies
+\(m_2(g)\ge e:=\lceil b/9\rceil\) (as every cycle of length \(\ell\ge2\)
+has \(\lfloor\ell/2\rfloor\ge\ell/3\)). The direct bound
+\(T_d(Q)\le (|Q|-1)/(d^e-1)\) passes whenever \(U(b)\le d^e\). When
+\(f:=b-3e>0\), every element with \(m_2(g)=e\) fixes at least \(f\)
+points; by transitivity \(\sum_{g\in Q}\operatorname{fix}(g)=|Q|\), so
+at most \(|Q|/f\) nonidentity elements have \(m_2(g)=e\), yielding the
+sharper bound
+\begin{equation}\label{eq:normrefine}
+ T_d(Q)\le \frac{U(b)}{f(d^e-1)}+\frac{U(b)}{d^{e+1}-1}.
+\end{equation}
+For every \(b\ge2048\), writing \(2^h\le b<2^{h+1}\) (\(h\ge11\)),
+induction from \(2^{11}=2048\ge9\cdot12^2\) and \(2(h+1)^2\ge(h+2)^2\)
+gives \(b/9\ge(h+1)^2\), whence
+\(U(b)\le b^{h+1}\le2^{(h+1)^2}\le2^{b/9}\le d^e\) for all \(d\ge2\).
+For every row \((a,b_0)\) of Table~\ref{tab:primtop} and every
+\(b_0\le b<2048\) not already discharged by the full-wreath threshold
+\(a\ge\min(\lceil d_b\rceil,s_b^\triangle)\) of Section~\ref{sec:wall},
+exact integer arithmetic verifies \(U(b)\le d^e\) or \eqref{eq:normrefine}
+\(\le1\).
 
-For \(x\ge24\), \(2^{x/2}/18\ge x/2+4\), by its value at 24 and
-the increasing ratio. In particular \(b/(6t)\ge\sqrt b/18
-\ge\log_2(3\sqrt b)+2\), whence \(q\le1/4\). The two contributions
-are at most \(2q^t\) and \(2q^2/(1-q)\le1/6\).
-Their sum is strictly below one. This includes the subset and
-product-action families in full. The claimed block and singleton
-consequences follow from Section~\ref{sec:fock}.
+\paragraph{2. Mathieu exceptions.}
+At \(b\in\{11,12,23,24\}\) with \(b\ge b_0(a)\), if neither the
+full-wreath criterion nor \(|Q|\le d^e\) already suffices, use
+\(4\)-transitivity: for each \(j\in\{e,\ldots,4\}\), an element with
+\(m_2(g)=j\) fixes at least \(f_j=\max(0,b-3j)\) points, and for
+\(r_j=\min(4,f_j)\) the sum of ordered fixed \(r_j\)-tuples over \(Q\)
+equals \(|Q|\), bounding the number of such elements by
+\(|Q|/(f_j)_{r_j}\). The remaining elements have \(m_2(g)\ge5\), so
+\(T_d(Q)\le |Q|/(d^5-1)+\sum_{j=e}^4 |Q|/[(f_j)_{r_j}(d^j-1)]\le1\),
+verified in exact rational arithmetic for every applicable row.
+
+\paragraph{3. Subset/product actions.}
+Let \(v=\binom{m}{k}\), \(b=v^l\), \(1\le k\le m/2\), \((k,l)\ne(1,1)\),
+and bound \(T_d(S_m\wr S_l)\) for the full ambient group (which bounds
+every subgroup by positivity of summands). A permutation in \(S_m\)
+moving \(s\ge2\) letters moves at least \(vs(m-k)/(m(m-1))\) of the
+\(k\)-subsets (counting pairs \((x,K)\) with \(x\in K,gx\notin K\), at
+most \(k\) per moved subset). Hence a base tuple with coordinate supports
+\(s_1,\ldots,s_l\) has motion at least \(b\sum s_i/(2ml)\) (using maximum
+at least average), while any element permuting coordinates nontrivially
+fixes at most \(v^{l-1}\) tuples, hence moves at least \(b/2\) tuples.
+
+Whenever
+\begin{equation}\label{eq:prodcut}
+ b\ge 6ml\lceil\log_2(8ml)\rceil,
+\end{equation}
+putting \(z=md^{-b/(6ml)}\le1/(8l)\) and counting at most \(m^s\)
+permutations of support \(s\ge2\) per coordinate bounds the base sum of
+\(d^{-m_2}\) by \((1+z^2/(1-z))^l-1\le1/55\) (since \(lz^2/(1-z)\le1/56\))
+and the coordinate-moving sum by \((ml)^{ml}d^{-b/6}\le8^{-ml}\).
+Multiplying by \(2\) to pass from \(d^{-m_2}\) to \((d^{m_2}-1)^{-1}\)
+gives \(T_d(S_m\wr S_l)\le2(1/55+1/8)<1\).
+
+Every violation of \eqref{eq:prodcut} has \(m<256\) and \(l<16\):
+for \(l\ge16\), \(m^{l-2}\ge2^{l-2}\ge6l^2\) implies \(b\ge6(ml)^2\),
+which implies \eqref{eq:prodcut}; the same holds for \(m\ge256,l\ge3\);
+and for \(m\ge256,l\le2\) we have \(b/(ml)\ge(m-1)/2\) while
+\(2^h-1\ge12(h+5)\) for \(h\ge8\). For all remaining triples
+\((m,k,l)\) with \(b\ge5\) violating \eqref{eq:prodcut} and not
+discharged by the full-wreath threshold (302 triples in total), exact
+derangement counts \(\binom{m}{s}\,{!}s\) together with the upper bound
+\(f(m,k,s)=\min\bigl(v-\lceil vs(m-k)/(m(m-1))\rceil,\;v-2\binom{m-2}{k-1}\bigr)\)
+on fixed \(k\)-sets (sharpened to \(m-s\) at \(k=1\) and
+\(\binom{m-s}{2}+\lfloor s/2\rfloor\) at \(k=2\)) produce a finite
+fixed-point histogram whose dyadic-rational upper sum verifies
+\(T_d(S_m\wr S_l)\le1\) at the minimal applicable row \(a\) (and hence
+for all larger \(a\)). Combining all three branches proves
+Theorem~\ref{thm:large}.
 \end{proof}
 
 \section{Full wreath products and the matching coefficients}\label{sec:wall}
@@ -1123,6 +1212,105 @@ Applying the average to this full sum gives
 the asserted transfer when \(a\ge d_b\). If \(a=1\) the trivial
 full-wreath comparison is equality, and \(b=2\) has \(d_2=1\).
 For \(b=3\), \(d_3=5\) suffices for every \(a\ge3\).
+
+\subsection{Color-boosted transfer, triangle matching, and frame-operator induction}\label{sec:imprimboost}
+
+Three independent refinements tighten the full-wreath transfer.
+
+\paragraph{Intransitive base color boost.}
+Suppose \(H\le L\wr Q\) where \(L\le S_a\) preserves a partition of each
+cell into \(r\) color classes of sizes \(a_1,\ldots,a_r\)
+(\(\sum_{\nu=1}^r a_\nu=a\)). Replace the one-particle Gram space by the
+orthogonal direct sum of \(r\) copies indexed by color, sending each
+vector to its color copy, and denote the resulting Gram matrix by \(A'\).
+Every \(h\in L\wr Q\) preserves colors, so \(f_{A'}(h)=f_A(h)\), while
+\(\per A'\le\per A\) by \eqref{eq:fock} on the color products. On \(A'\),
+each cell permanent factors as \(P_i=\prod_{\nu=1}^r P_{i\nu}\). Testing
+block-diagonal scalings \(T=\bigoplus_\nu T_\nu\) gives
+\(w_{ij}\le W_{ij}:=\prod_{\nu=1}^r w_{ij,\nu}\), so the coset upper
+bound of Section~\ref{sec:fock} remains valid with \(W_{ij}\) under
+\eqref{eq:BD} alone (without requiring property \(\Prop\) on individual
+color projections). On the lower-bound side, orthogonality and the
+two-cell bound \eqref{eq:fock} give
+\[
+ \frac{\per A'_{B_i\cup B_j}}{P_iP_j}
+ \ge \prod_{\nu=1}^r(1+a_\nu w_{ij,\nu}^2)
+ \ge 1+s_* W_{ij}^2,\qquad
+ s_*:=\prod_{\nu=1}^r(1+a_\nu)-1,
+\]
+using \(0\le w_{ij,\nu}^2\le1\) on every nonempty subset product. Thus
+\(a\) may be replaced by \(s_*\) in both the pointwise test
+\(T_{1+s_*}(Q)\le1\) and the matching-averaging tests below. In
+particular, for singleton colors (\(L=1\)), \(s_*=2^a-1\) gives a
+logarithmic full-top threshold \(a\ge\lceil\log_2(1+\lceil d_b\rceil)\rceil\).
+
+\paragraph{Triangle-monomial matching threshold.}
+Write \(s\) for the available transfer parameter (\(a\) or \(s_*\)),
+\(x_e=W_e^2\), \(m=\lfloor b/2\rfloor\),
+\(E_k=(b)_{2k}/(2^k k!)\), \(S=\sum_e x_e\), and
+\(D=\sum_{\{e,f\}:\,e\cap f=\varnothing} x_e x_f\). Averaging
+\(\prod_{e\in M}(1+s x_e)\) over uniform size-\(m\) matchings gives
+coefficient \(s^k\binom{m}{k}/E_k\) on each individual \(k\)-matching.
+On the upper side, exclude the single \(3\)-cycles first and bound all
+other nonidentity permutations by uniform cycle-matching averages
+(\(E_1\) transpositions at \(k=1\), and \(N_{b,k}\) permutations at
+\(k\ge2\), computed exactly by
+\(N_{b,k}=\sum_{j=1}^b(b-1)_{j-1}N_{b-j,k-\lfloor j/2\rfloor}\)).
+For the excluded single \(3\)-cycles, let \(V\) have zero diagonal and
+off-diagonal entries \(W_{ij}\). Their total weight is
+\(\tr(V^3)/3\le(\sum\lambda_i^2)^{3/2}/3=(2S)^{3/2}/3\). Since each edge
+is incident to \(2b-3\) edges counting itself, \(S^2\le(2b-3)S+2D\).
+Using \(\sqrt{2S}\le h/2+S/h\) with \(h=\lceil\sqrt{4b-6}\rceil\) bounds
+the \(3\)-cycle sum by \(\alpha S+\beta D\), where
+\(\alpha=h/3+2(2b-3)/(3h)\) and \(\beta=4/(3h)\). For \(b\ge4\), define
+\(s_b^\triangle\) as the least positive integer \(s\) satisfying
+\begin{equation}\label{eq:trithresh}
+ ms\ge(1+\alpha)E_1,\qquad
+ \binom{m}{2}s^2\ge N_{b,2}+\beta E_2,\qquad
+ \binom{m}{k}s^k\ge N_{b,k}\quad(3\le k\le m).
+\end{equation}
+Comparing coefficients on every matching size proves the transfer
+whenever \(s_*\ge\min(\lceil d_b\rceil,s_b^\triangle)\). This strictly
+improves \(\lceil d_b\rceil\) for every \(b\ge10\) (for example
+\(57\to47\) at \(b=10\), \(77\to65\) at \(b=11\), \(85\to72\) at
+\(b=12\), \(247\to226\) at \(b=20\), and \(1027\to983\) at \(b=40\)).
+
+\paragraph{Frame-operator induction.}
+Let \(L\le S_a\) satisfy \(\Prop(L)\), let \(b\ge2\), and assume
+\(\Prop(L\wr S_{b-1})\). For a Gram realization with positive definite
+physical matrix (singular inputs follow by adding \(\epsilon I\) and
+passing to the limit), let \(X=\sum_{h\in L\wr S_b}u_hu_h^*\) be the
+frame operator, whose norm equals \(\norm{\mathcal M_{L\wr S_b}(A)}\).
+Fix one physical root cell with product \(q\) of degree \(a\), let \(p\)
+be the product of the remaining \(m=b-1\) cells of degree \(n=am\), and
+write \(r=P/(P_qP_p)\ge1+an\tr(R_qR_p)\) by \eqref{eq:fock}. Set
+\(c=an\), \(T=(I+cR_q)^{1/n}\), and \(v=(1+c/a)^{-1/m}=(1+am)^{-1/m}\).
+Slotwise AM--GM gives \(T^{\otimes n}\preceq I+(c/n)\sum_{s=1}^n(R_q)_{(s)}\),
+whence \(P_p(T)\le P_p(1+\frac{c}{an}(r-1))=rP_p=P/P_q\). On a single
+ordered cell put \(A_0=X_q/P_q\preceq I\) and \(B=(T^{-1})^{\otimes a}\).
+Setting \(S=(I-T^{-a})^{1/a}\) on the span of the root vectors, H\"older's
+inequality gives \(S^{\otimes a}\preceq I-B\), and applying \(\Prop(L)\)
+with metric \(S^{-1}\) gives
+\(A_0\preceq(P_q(S^{-1})/P_q)S^{\otimes a}\preceq\tr(R_qS^{-a})S^{\otimes a}\).
+Each eigenvalue \(\lambda\) of \(R_q\) contributes
+\(\lambda/(1-(1+c\lambda)^{-1/m})=\lambda+c^{-1}\sum_{j=0}^{m-1}(1+c\lambda)^{j/m}\),
+which is concave in \(\lambda\); averaging over the \(a\) eigenvalues of
+mean \(1/a\) bounds the trace by \((1-v)^{-1}\), proving
+\(B\preceq I-(1-v)A_0\). Splitting \(X\) by the tensor position of the
+physical root and applying \(\Prop(L\wr S_{b-1})\) with metric \(T^{1/2}\)
+on the remaining \(b-1\) positions gives
+\[
+ X\preceq P_qP_p(T)\sum_{j=1}^b(A_0)_{(j)}\prod_{i\ne j}B_{(i)}
+  \preceq P\sum_{j=1}^b(A_0)_{(j)}\prod_{i\ne j}\bigl(I-(1-v)A_0\bigr)_{(i)}.
+\]
+In a product eigenbasis of \(A_0\) the multiaffine sum is maximized at
+corners \(z\in\{0,1\}^b\), giving \(\max_{1\le k\le b}kv^{k-1}\). When
+\(1+a(b-1)\ge2^{b-1}\) we have \(v\le1/2\) and \(kv^{k-1}\le1\) for all
+\(k\ge1\), proving \(\Prop(L\wr S_b)\). Since \(\Prop(S_3)\) holds, the
+tests \(4\ge2,7\ge4,10\ge8\) close \(\Prop(S_3\wr S_4)\) directly.
+(Note that \(\Prop(L)\) requires the vector-state property on \(L\),
+which fails for \(L=S_5\) by~\cite{Shchesnovich}.)
+
 We next supply the remaining three-quadratic argument.
 
 \subsection{Three factorizable quadratics}\label{sec:quadratics}
@@ -1295,6 +1483,24 @@ in every sufficiently large block multiplicity would also settle every
 smaller multiplicity. The fixed-rank hypothesis in
 Theorem~\ref{thm:wreath} changes that question.
 
+\paragraph{Exact two-cell transfer obstruction.}
+In the general coset bound of Section~\ref{sec:fock}, one might ask
+whether the linear gain \(1+aw_{12}^2\) can be raised to \(1+(2^a-1)w_{12}^2\)
+as in Lemma~\ref{lem:factor}. This already fails at \(a=2\). Whenever
+\(R_1=R_2\), Jensen's inequality on \(\log(T^{\otimes a})\) gives
+\(\ip{\psi_1}{T^{\otimes a}\psi_1}\ge\exp(a\tr R_1\log T)\), and
+pairing with \(T^{-1}\) forces \(w_{12}=1\). Taking the two orthonormal
+bases \(q=xy\) and \(p=(x+iy)(x-iy)=x^2+y^2\) in \(\C^2\) gives
+\(R_q=R_p=\frac12I_2\), hence \(w_{12}=1\), while \(P_q=1,P_p=4\), and
+\(P_{qp}=\norm{x^3y+xy^3}^2=12\), so \(P_{qp}/(P_qP_p)=3=1+2w_{12}^2\).
+Combined with \(f(a)\ge a\), this proves the sharp value \(f(2)=2\).
+Orthogonal direct sums of this pair give
+\(f(a)\le3^{\lfloor a/2\rfloor}2^{a\bmod 2}-1\), while averaging a
+Haar-rotated copy of \(q=x_1\cdots x_a\) over \(\operatorname{Sym}^a(\C^a)\)
+gives \(f(a)\le\binom{3a-1}{a}/\binom{2a-1}{a}-1\), showing that even
+the exponential base \(2\) cannot hold asymptotically for the uncolored
+weight \(w_{12}\).
+
 \begin{prop}[Failure of unrestricted Fock Super-Wick]\label{prop:counter}
 For every \(a\ge2,\ b\ge3\) there exist homogeneous degree-\(a\)
 polynomials \(q_1,\ldots,q_b\) such that
@@ -1369,21 +1575,26 @@ for every \(b\ge3\).
 \end{proof}
 
 \paragraph{Extent of the finite and formal verification.}
-The companion program evaluates Table~\ref{tab:spectrum}, enumerates
-the matching incidences on five and seven vertices, and checks the
-rational coefficients in the affine and cubic estimates. It tests
-all degrees in Table~\ref{tab:powers}, the starting inequalities for
-the two large-degree arguments, and the counts \(N_{b,k}\) through
-\(b=8\). It also recomputes the finite numerical counterexamples.
-The entire exact rational and finite combinatorial certificate suite
-is independently formalized in self-contained, zero-Mathlib Lean~4
-(17~files, 1{,}401~lines, 118~declarations locked by 34~definitional
-\texttt{rfl} specification checks, strictly within the core axioms
-\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound},
-with no \texttt{sorry}, custom axioms, or \texttt{native\_decide}) and
-verified across 4{,}654 exported declarations with zero errors by
-\texttt{leanchecker}, \texttt{leanchecker-paranoid}, and the
-independent Rust kernel \texttt{nanoda\_bin}. All analytic,
+The companion program \texttt{verify.py} evaluates Table~\ref{tab:spectrum},
+enumerates the matching incidences on five and seven vertices, checks the
+rational coefficients in the affine and cubic estimates, tests all degrees
+in Table~\ref{tab:powers}, and recomputes the finite polynomial
+counterexamples. A second pure-standard-library script
+\texttt{verify\_imprimitive\_bridge.py} certifies the full-wreath
+triangle-monomial thresholds \(s_b^\triangle\) through \(b=40\), every
+normal-branch and Mathieu inequality for Table~\ref{tab:primtop} below
+\(2048\), all \(302\) remaining finite subset/product triples \((m,k,l)\)
+via exact dyadic-rational histograms, and exact Gaussian-integer checks
+of the \(f(2)=2\) obstruction and color-boosted two-cell bounds.
+The exact rational and finite combinatorial certificate suite of
+\texttt{verify.py} is independently formalized in self-contained,
+zero-Mathlib Lean~4 (17~files, 1{,}401~lines, 118~declarations locked by
+34~definitional \texttt{rfl} specification checks, strictly within the
+core axioms \texttt{propext}, \texttt{Classical.choice}, and
+\texttt{Quot.sound}, with no \texttt{sorry}, custom axioms, or
+\texttt{native\_decide}) and verified across 4{,}654 exported declarations
+with zero errors by \texttt{leanchecker}, \texttt{leanchecker-paranoid},
+and the independent Rust kernel \texttt{nanoda\_bin}. All analytic,
 representation-theoretic, supersolvable, wreath-transfer, and
 large-degree group-theoretic arguments extending these exact
 certificates to continuous matrix families and unbounded degrees remain
@@ -1400,7 +1611,7 @@ verification scripting, Lean~4 formalization, and manuscript drafting.
 
 \begin{thebibliography}{99}
 \raggedright
-\setlength{\itemsep}{3pt}
+\setlength{\itemsep}{1pt}
 \setlength{\parskip}{0pt}
 
 \bibitem{BabaiU} L. Babai, On the order of uniprimitive permutation groups,
@@ -1423,6 +1634,12 @@ Oppenheim's inequality?, \emph{Amer. Math. Monthly} \textbf{89}
 \bibitem{Lieb} E. H. Lieb, Proofs of some conjectures on permanents,
 \emph{J. Math. Mech.} \textbf{16} (1966), no.~2, 127--134.
 \doi{10.1512/iumj.1967.16.16008}.
+
+\bibitem{LiebeckSaxl} M. W. Liebeck and J. Saxl,
+Minimal degrees of primitive permutation groups, with an application to
+monodromy groups of covers of Riemann surfaces,
+\emph{Proc. London Math. Soc.} (3) \textbf{63} (1991), no.~2, 266--314.
+\doi{10.1112/plms/s3-63.2.266}.
 
 \bibitem{Maroti} A. Mar\'oti, On the orders of primitive groups,
 \emph{J. Algebra} \textbf{258} (2002), no.~2, 631--640.
