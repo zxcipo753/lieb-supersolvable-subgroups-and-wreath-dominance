@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the manuscript in preferred-citation when using this work."
 type: software
+version: 1.1.0
 title: "Lieb's Permanental Dominance Conjecture for All Supersolvable Subgroups, Hereditary Wreath Transfer, and Non-Giant Primitive Tops"
 authors:
   - family-names: Peng

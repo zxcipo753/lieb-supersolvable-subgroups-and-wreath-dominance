@@ -1,0 +1,11 @@
+name = "lieb_paper3"
+version = "0.1.0"
+defaultTargets = ["LiebPaper3"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "LiebPaper3"

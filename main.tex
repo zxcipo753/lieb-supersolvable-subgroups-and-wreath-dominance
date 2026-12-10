@@ -1368,17 +1368,27 @@ coordinates. Each multiplies both sides by \(a!\), proving the claim
 for every \(b\ge3\).
 \end{proof}
 
-\paragraph{Extent of the finite verification.}
+\paragraph{Extent of the finite and formal verification.}
 The companion program evaluates Table~\ref{tab:spectrum}, enumerates
 the matching incidences on five and seven vertices, and checks the
 rational coefficients in the affine and cubic estimates. It tests
 all degrees in Table~\ref{tab:powers}, the starting inequalities for
 the two large-degree arguments, and the counts \(N_{b,k}\) through
 \(b=8\). It also recomputes the finite numerical counterexamples.
-The implications for continuous ranges of matrices, for arbitrary
-representations and for all larger degrees follow from the proofs
-above. The optional evaluations on complex matrices serve as numerical
-diagnostics.
+The entire exact rational and finite combinatorial certificate suite
+is independently formalized in self-contained, zero-Mathlib Lean~4
+(17~files, 1{,}401~lines, 118~declarations locked by 34~definitional
+\texttt{rfl} specification checks, strictly within the core axioms
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound},
+with no \texttt{sorry}, custom axioms, or \texttt{native\_decide}) and
+verified across 4{,}654 exported declarations with zero errors by
+\texttt{leanchecker}, \texttt{leanchecker-paranoid}, and the
+independent Rust kernel \texttt{nanoda\_bin}. All analytic,
+representation-theoretic, supersolvable, wreath-transfer, and
+large-degree group-theoretic arguments extending these exact
+certificates to continuous matrix families and unbounded degrees remain
+proved in prose above. The optional evaluations on complex matrices
+serve as numerical diagnostics.
 
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, posed the
@@ -1386,7 +1396,7 @@ problems on supersolvable subgroups and wreath-product transfer for
 Lieb's permanental dominance conjecture, directed the proof strategy,
 and take responsibility for the content of the paper. AI assistants
 (Codex and Antigravity) contributed to proof exploration, exact rational
-verification scripting, and manuscript drafting.
+verification scripting, Lean~4 formalization, and manuscript drafting.
 
 \begin{thebibliography}{99}
 \raggedright

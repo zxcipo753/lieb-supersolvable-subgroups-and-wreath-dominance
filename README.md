@@ -3,7 +3,7 @@
 Qian Peng and Peiwei Wu · December 11, 2026  
 Corresponding author: Qian Peng, `qianpeng@student.unimelb.edu.au`
 
-[Read the manuscript](main.pdf) · [LaTeX source](main.tex) · [Exact certificates](verify.py)
+[Read the manuscript](main.pdf) · [LaTeX source](main.tex) · [Exact certificates](verify.py) · [Lean 4 formalization](lean/)
 
 For every supersolvable permutation group, in its given action and in every degree, the permanent of a complex Hermitian positive semidefinite matrix bounds each vector state of every unitary representation. The normalized character inequality follows by taking the trace. The proof includes singular inputs and groups acting across several orbits with a shared kernel.
 
@@ -27,6 +27,21 @@ python3 verify.py
 The default run uses integer and rational arithmetic. It reproduces the 19 spectral comparisons, the individual weights of all 15 and 105 two-edge matchings, the seven-point three-edge incidences, the factorial endpoints in the affine row estimate, and the cubic scaling identities. It checks all 116 prime powers below 512, both large-degree threshold arguments at their starting values, the counts of permutations by matching number through degree eight, the rank-two starting value, and both counterexamples. The manuscript supplies the analytic and group-theoretic arguments extending these checks to all inputs.
 
 The optional command `python3 verify.py --stress` also evaluates complex matrices in floating-point arithmetic. These examples exercise the orbit-Gram transpose, the nine-point block indices, the affine gap and the orthogonal-factor specialization.
+
+## Pure-kernel Lean 4 formalization (`lean/`)
+
+The [`lean/`](lean/) directory contains a self-contained, zero-Mathlib Lean 4 (`v4.35.0`) formalization of the entire exact rational and finite combinatorial certificate suite (Part I of `verify.py`):
+
+- **Scope:** 17 Lean files (1,401 lines), 118 public declarations, and 34 definitional `rfl` specification checks in `LiebPaper3/SpecGate.lean` bundled in `LiebPaper3.Audit.verified_bundle`. The analytic supersolvable, wreath-transfer, and asymptotic group-theoretic proofs remain proved in prose in `main.tex`.
+- **Kernel hygiene:** Zero `sorry`, zero `admit`, zero custom axioms, zero `native_decide`, zero `unsafe`/`implemented_by`/`extern`; `#print axioms` lies strictly within `{Classical.choice, Quot.sound, propext}`.
+- **Independent multi-kernel verification:** Verified across 4,654 exported declarations with zero errors by `leanchecker --from-export`, `leanchecker-paranoid --from-export`, `lake env leanchecker --fresh LiebPaper3.Audit`, and the independent Rust kernel `nanoda_bin` (full machine-readable log in [`lean/audit_report.json`](lean/audit_report.json)).
+
+To reproduce the Lean 4 build and multi-kernel audit locally (requires Lean 4 `v4.35.0`, `leanexport`, `leanchecker`, `leanchecker-paranoid`, and `nanoda_bin`):
+
+```sh
+cd lean
+python3 -I -B check_lean.py --threads 2 --json-out audit_report.json
+```
 
 ## Building and citing
 

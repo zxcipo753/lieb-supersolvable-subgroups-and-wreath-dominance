@@ -1,0 +1,757 @@
+{
+  "axioms": {
+    "LiebPaper3.Affine.eleven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.factorial_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.large_order_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.nineteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.row_parameters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.seventeen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.slope_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.thirteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.thirty_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.twenty_nine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Affine.twenty_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.affine_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.bundle_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.charge_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.coefficient_bounds_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.cubic_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.determinant_identity_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.entry_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.fock_forms_spec_rfl": [],
+    "LiebPaper3.Audit.higher_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.incidence_definition_spec_rfl": [
+      "propext"
+    ],
+    "LiebPaper3.Audit.inventory_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.matching_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.matching_tables_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.medium_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.minor_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.power_column_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.power_minima_spec_rfl": [],
+    "LiebPaper3.Audit.power_table_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.prime_test_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.product_action_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.quadratic_gap_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.rank_two_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.row_constants_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.simplex_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.small_order_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.spectral_tables_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.square_split_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.super_wick_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.tetrahedral_definition_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.tetrahedral_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.tops_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.two_point_definition_spec_rfl": [
+      "propext"
+    ],
+    "LiebPaper3.Audit.valid_row_definition_spec_rfl": [],
+    "LiebPaper3.Audit.verified_bundle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Audit.wreath_rows_spec_rfl": [],
+    "LiebPaper3.Audit.wreath_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.blockEntry.eq_1": [],
+    "LiebPaper3.Cubic.crossEntry.eq_1": [],
+    "LiebPaper3.Cubic.determinant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.negative_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.orbitEntry.eq_1": [],
+    "LiebPaper3.Cubic.point.eq_1": [],
+    "LiebPaper3.Cubic.rank_constants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.rationalize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.source_cells": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Cubic.square_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Matching.Row.mk.inj": [],
+    "LiebPaper3.Matching.Row.mk.injEq": [
+      "propext"
+    ],
+    "LiebPaper3.Matching.Row.mk.sizeOf_spec": [],
+    "LiebPaper3.Matching.averaging_constants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Matching.coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Matching.five_inventory": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Matching.principal_incidences": [
+      "propext"
+    ],
+    "LiebPaper3.Matching.seven_inventory": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Matching.tangent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Obstructions.fock_data": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Obstructions.gram_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Obstructions.higher_degree_witnesses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Obstructions.super_wick_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Obstructions.tetrahedral_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.add_associative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.denominator_positive": [],
+    "LiebPaper3.Q.div_cancels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.eq_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.fraction_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.le_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.lt_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Q.mul_distributes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Simplex.comparison_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Simplex.five_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Simplex.residual_for_all_p": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Simplex.seven_all_p": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Simplex.seven_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Tops.PowerRow.mk.inj": [],
+    "LiebPaper3.Tops.PowerRow.mk.injEq": [
+      "propext"
+    ],
+    "LiebPaper3.Tops.PowerRow.mk.sizeOf_spec": [],
+    "LiebPaper3.Tops.binary_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_1": [],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_3": [],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_4": [],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_5": [],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_6": [],
+    "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_7": [],
+    "LiebPaper3.Tops.product_alternative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Tops.small_order_alternative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Tops.solvable_powers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.examples": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.labelled.eq_def": [],
+    "LiebPaper3.Wreath.labelled_counts": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.labelled_eq_weighted": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.quadratic_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.quadratic_wall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.rank_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebPaper3.Wreath.recurrence_counts": [],
+    "LiebPaper3.Wreath.weighted.eq_def": [],
+    "LiebPaper3.choose.eq_1": [],
+    "LiebPaper3.choose_zero": [
+      "propext"
+    ],
+    "LiebPaper3.factorial.eq_1": [],
+    "LiebPaper3.factorial.eq_2": [],
+    "LiebPaper3.factorial.eq_def": [],
+    "LiebPaper3.factorial_succ": [],
+    "LiebPaper3.falling.eq_1": [],
+    "LiebPaper3.falling.eq_2": [],
+    "LiebPaper3.falling.eq_def": [],
+    "LiebPaper3.permutations.eq_1": [],
+    "LiebPaper3.permutations.eq_2": [],
+    "LiebPaper3.permutations.eq_def": []
+  },
+  "build": {
+    "exit_code": 0,
+    "seconds": 40.7,
+    "warnings": 0
+  },
+  "elapsed_seconds": 152.67,
+  "explicit_audit_targets": [
+    "LiebPaper3.Affine.eleven",
+    "LiebPaper3.Affine.factorial_endpoints",
+    "LiebPaper3.Affine.large_order_bound",
+    "LiebPaper3.Affine.nineteen",
+    "LiebPaper3.Affine.row_parameters",
+    "LiebPaper3.Affine.seventeen",
+    "LiebPaper3.Affine.slope_bound",
+    "LiebPaper3.Affine.thirteen",
+    "LiebPaper3.Affine.thirty_one",
+    "LiebPaper3.Affine.twenty_nine",
+    "LiebPaper3.Affine.twenty_three",
+    "LiebPaper3.Audit.affine_spec_rfl",
+    "LiebPaper3.Audit.bundle_spec_rfl",
+    "LiebPaper3.Audit.charge_definition_spec_rfl",
+    "LiebPaper3.Audit.coefficient_bounds_definition_spec_rfl",
+    "LiebPaper3.Audit.cubic_spec_rfl",
+    "LiebPaper3.Audit.determinant_identity_definition_spec_rfl",
+    "LiebPaper3.Audit.entry_definition_spec_rfl",
+    "LiebPaper3.Audit.fock_forms_spec_rfl",
+    "LiebPaper3.Audit.higher_definition_spec_rfl",
+    "LiebPaper3.Audit.incidence_definition_spec_rfl",
+    "LiebPaper3.Audit.inventory_definition_spec_rfl",
+    "LiebPaper3.Audit.matching_spec_rfl",
+    "LiebPaper3.Audit.matching_tables_spec_rfl",
+    "LiebPaper3.Audit.medium_definition_spec_rfl",
+    "LiebPaper3.Audit.minor_definition_spec_rfl",
+    "LiebPaper3.Audit.power_column_definition_spec_rfl",
+    "LiebPaper3.Audit.power_minima_spec_rfl",
+    "LiebPaper3.Audit.power_table_definition_spec_rfl",
+    "LiebPaper3.Audit.prime_test_definition_spec_rfl",
+    "LiebPaper3.Audit.product_action_definition_spec_rfl",
+    "LiebPaper3.Audit.quadratic_gap_definition_spec_rfl",
+    "LiebPaper3.Audit.rank_two_definition_spec_rfl",
+    "LiebPaper3.Audit.row_constants_definition_spec_rfl",
+    "LiebPaper3.Audit.simplex_spec_rfl",
+    "LiebPaper3.Audit.small_order_definition_spec_rfl",
+    "LiebPaper3.Audit.spectral_tables_spec_rfl",
+    "LiebPaper3.Audit.square_split_definition_spec_rfl",
+    "LiebPaper3.Audit.super_wick_spec_rfl",
+    "LiebPaper3.Audit.tetrahedral_definition_spec_rfl",
+    "LiebPaper3.Audit.tetrahedral_spec_rfl",
+    "LiebPaper3.Audit.tops_spec_rfl",
+    "LiebPaper3.Audit.two_point_definition_spec_rfl",
+    "LiebPaper3.Audit.valid_row_definition_spec_rfl",
+    "LiebPaper3.Audit.verified_bundle",
+    "LiebPaper3.Audit.wreath_rows_spec_rfl",
+    "LiebPaper3.Audit.wreath_spec_rfl",
+    "LiebPaper3.Cubic.determinant",
+    "LiebPaper3.Cubic.negative_factor",
+    "LiebPaper3.Cubic.rank_constants",
+    "LiebPaper3.Cubic.rationalize",
+    "LiebPaper3.Cubic.source_cells",
+    "LiebPaper3.Cubic.square_split",
+    "LiebPaper3.Matching.averaging_constants",
+    "LiebPaper3.Matching.coefficient",
+    "LiebPaper3.Matching.five_inventory",
+    "LiebPaper3.Matching.principal_incidences",
+    "LiebPaper3.Matching.seven_inventory",
+    "LiebPaper3.Matching.tangent",
+    "LiebPaper3.Obstructions.fock_data",
+    "LiebPaper3.Obstructions.gram_polynomial",
+    "LiebPaper3.Obstructions.higher_degree_witnesses",
+    "LiebPaper3.Obstructions.super_wick_gap",
+    "LiebPaper3.Obstructions.tetrahedral_gap",
+    "LiebPaper3.Q.add_associative",
+    "LiebPaper3.Q.denominator_positive",
+    "LiebPaper3.Q.div_cancels",
+    "LiebPaper3.Q.eq_cross",
+    "LiebPaper3.Q.fraction_le",
+    "LiebPaper3.Q.le_cross",
+    "LiebPaper3.Q.lt_cross",
+    "LiebPaper3.Q.mul_distributes",
+    "LiebPaper3.Simplex.comparison_count",
+    "LiebPaper3.Simplex.five_endpoints",
+    "LiebPaper3.Simplex.residual_for_all_p",
+    "LiebPaper3.Simplex.seven_all_p",
+    "LiebPaper3.Simplex.seven_endpoints",
+    "LiebPaper3.Tops.binary_threshold",
+    "LiebPaper3.Tops.product_alternative",
+    "LiebPaper3.Tops.small_order_alternative",
+    "LiebPaper3.Tops.solvable_powers",
+    "LiebPaper3.Wreath.examples",
+    "LiebPaper3.Wreath.labelled_counts",
+    "LiebPaper3.Wreath.labelled_eq_weighted",
+    "LiebPaper3.Wreath.quadratic_identity",
+    "LiebPaper3.Wreath.quadratic_wall",
+    "LiebPaper3.Wreath.rank_two",
+    "LiebPaper3.Wreath.recurrence_counts",
+    "LiebPaper3.choose_zero",
+    "LiebPaper3.factorial_succ"
+  ],
+  "export": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bytes": 18700917,
+    "decl_counts": {
+      "axiom": 3,
+      "ctors": 215,
+      "def": 1666,
+      "opaque": 2,
+      "quot": 4,
+      "recs": 175,
+      "thm": 2416,
+      "types": 173
+    },
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean_githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "lines": 361302,
+    "seconds": 1.75,
+    "sha256": "4aef189f2c2daf96938bf4255235b612940353d89abbccdc443baf7ff9d39e1a",
+    "targets": [
+      "LiebPaper3.Affine.eleven",
+      "LiebPaper3.Affine.factorial_endpoints",
+      "LiebPaper3.Affine.large_order_bound",
+      "LiebPaper3.Affine.nineteen",
+      "LiebPaper3.Affine.row_parameters",
+      "LiebPaper3.Affine.seventeen",
+      "LiebPaper3.Affine.slope_bound",
+      "LiebPaper3.Affine.thirteen",
+      "LiebPaper3.Affine.thirty_one",
+      "LiebPaper3.Affine.twenty_nine",
+      "LiebPaper3.Affine.twenty_three",
+      "LiebPaper3.Audit.affine_spec_rfl",
+      "LiebPaper3.Audit.bundle_spec_rfl",
+      "LiebPaper3.Audit.charge_definition_spec_rfl",
+      "LiebPaper3.Audit.coefficient_bounds_definition_spec_rfl",
+      "LiebPaper3.Audit.cubic_spec_rfl",
+      "LiebPaper3.Audit.determinant_identity_definition_spec_rfl",
+      "LiebPaper3.Audit.entry_definition_spec_rfl",
+      "LiebPaper3.Audit.fock_forms_spec_rfl",
+      "LiebPaper3.Audit.higher_definition_spec_rfl",
+      "LiebPaper3.Audit.incidence_definition_spec_rfl",
+      "LiebPaper3.Audit.inventory_definition_spec_rfl",
+      "LiebPaper3.Audit.matching_spec_rfl",
+      "LiebPaper3.Audit.matching_tables_spec_rfl",
+      "LiebPaper3.Audit.medium_definition_spec_rfl",
+      "LiebPaper3.Audit.minor_definition_spec_rfl",
+      "LiebPaper3.Audit.power_column_definition_spec_rfl",
+      "LiebPaper3.Audit.power_minima_spec_rfl",
+      "LiebPaper3.Audit.power_table_definition_spec_rfl",
+      "LiebPaper3.Audit.prime_test_definition_spec_rfl",
+      "LiebPaper3.Audit.product_action_definition_spec_rfl",
+      "LiebPaper3.Audit.quadratic_gap_definition_spec_rfl",
+      "LiebPaper3.Audit.rank_two_definition_spec_rfl",
+      "LiebPaper3.Audit.row_constants_definition_spec_rfl",
+      "LiebPaper3.Audit.simplex_spec_rfl",
+      "LiebPaper3.Audit.small_order_definition_spec_rfl",
+      "LiebPaper3.Audit.spectral_tables_spec_rfl",
+      "LiebPaper3.Audit.square_split_definition_spec_rfl",
+      "LiebPaper3.Audit.super_wick_spec_rfl",
+      "LiebPaper3.Audit.tetrahedral_definition_spec_rfl",
+      "LiebPaper3.Audit.tetrahedral_spec_rfl",
+      "LiebPaper3.Audit.tops_spec_rfl",
+      "LiebPaper3.Audit.two_point_definition_spec_rfl",
+      "LiebPaper3.Audit.valid_row_definition_spec_rfl",
+      "LiebPaper3.Audit.verified_bundle",
+      "LiebPaper3.Audit.wreath_rows_spec_rfl",
+      "LiebPaper3.Audit.wreath_spec_rfl",
+      "LiebPaper3.Cubic.blockEntry.eq_1",
+      "LiebPaper3.Cubic.crossEntry.eq_1",
+      "LiebPaper3.Cubic.determinant",
+      "LiebPaper3.Cubic.negative_factor",
+      "LiebPaper3.Cubic.orbitEntry.eq_1",
+      "LiebPaper3.Cubic.point.eq_1",
+      "LiebPaper3.Cubic.rank_constants",
+      "LiebPaper3.Cubic.rationalize",
+      "LiebPaper3.Cubic.source_cells",
+      "LiebPaper3.Cubic.square_split",
+      "LiebPaper3.Matching.Row.mk.inj",
+      "LiebPaper3.Matching.Row.mk.injEq",
+      "LiebPaper3.Matching.Row.mk.sizeOf_spec",
+      "LiebPaper3.Matching.averaging_constants",
+      "LiebPaper3.Matching.coefficient",
+      "LiebPaper3.Matching.five_inventory",
+      "LiebPaper3.Matching.principal_incidences",
+      "LiebPaper3.Matching.seven_inventory",
+      "LiebPaper3.Matching.tangent",
+      "LiebPaper3.Obstructions.fock_data",
+      "LiebPaper3.Obstructions.gram_polynomial",
+      "LiebPaper3.Obstructions.higher_degree_witnesses",
+      "LiebPaper3.Obstructions.super_wick_gap",
+      "LiebPaper3.Obstructions.tetrahedral_gap",
+      "LiebPaper3.Q.add_associative",
+      "LiebPaper3.Q.denominator_positive",
+      "LiebPaper3.Q.div_cancels",
+      "LiebPaper3.Q.eq_cross",
+      "LiebPaper3.Q.fraction_le",
+      "LiebPaper3.Q.le_cross",
+      "LiebPaper3.Q.lt_cross",
+      "LiebPaper3.Q.mul_distributes",
+      "LiebPaper3.Simplex.comparison_count",
+      "LiebPaper3.Simplex.five_endpoints",
+      "LiebPaper3.Simplex.residual_for_all_p",
+      "LiebPaper3.Simplex.seven_all_p",
+      "LiebPaper3.Simplex.seven_endpoints",
+      "LiebPaper3.Tops.PowerRow.mk.inj",
+      "LiebPaper3.Tops.PowerRow.mk.injEq",
+      "LiebPaper3.Tops.PowerRow.mk.sizeOf_spec",
+      "LiebPaper3.Tops.binary_threshold",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_1",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_3",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_4",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_5",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_6",
+      "LiebPaper3.Tops.instDecidableEqPowerRow.decEq._proof_7",
+      "LiebPaper3.Tops.product_alternative",
+      "LiebPaper3.Tops.small_order_alternative",
+      "LiebPaper3.Tops.solvable_powers",
+      "LiebPaper3.Wreath.examples",
+      "LiebPaper3.Wreath.labelled.eq_def",
+      "LiebPaper3.Wreath.labelled_counts",
+      "LiebPaper3.Wreath.labelled_eq_weighted",
+      "LiebPaper3.Wreath.quadratic_identity",
+      "LiebPaper3.Wreath.quadratic_wall",
+      "LiebPaper3.Wreath.rank_two",
+      "LiebPaper3.Wreath.recurrence_counts",
+      "LiebPaper3.Wreath.weighted.eq_def",
+      "LiebPaper3.choose.eq_1",
+      "LiebPaper3.choose_zero",
+      "LiebPaper3.factorial.eq_1",
+      "LiebPaper3.factorial.eq_2",
+      "LiebPaper3.factorial.eq_def",
+      "LiebPaper3.factorial_succ",
+      "LiebPaper3.falling.eq_1",
+      "LiebPaper3.falling.eq_2",
+      "LiebPaper3.falling.eq_def",
+      "LiebPaper3.permutations.eq_1",
+      "LiebPaper3.permutations.eq_2",
+      "LiebPaper3.permutations.eq_def"
+    ],
+    "total_exported_decls": 4654
+  },
+  "external_packages": [],
+  "file_count": 17,
+  "forbidden_constructs": 0,
+  "leanchecker-paranoid_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 48.04
+  },
+  "leanchecker_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 37.66
+  },
+  "nanoda_bin": {
+    "declarations": 4654,
+    "errors": 0,
+    "exit_code": 0,
+    "output": "axiom propext {a b : Prop} : Iff a b \u2192 Eq a b\n\naxiom Quot.sound.{u} {\u03b1 : Sort u} {r : \u03b1 \u2192 \u03b1 \u2192 Prop} {a b : \u03b1} : r a b \u2192 Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {\u03b1 : Sort u} : Nonempty \u03b1 \u2192 \u03b1\n\nChecked 4654 declarations with no errors",
+    "seconds": 17.74,
+    "threads": 2
+  },
+  "per_file_lines": {
+    "LiebPaper3.lean": 2,
+    "LiebPaper3/AffinePrimes.lean": 47,
+    "LiebPaper3/Audit.lean": 441,
+    "LiebPaper3/Counterexamples.lean": 22,
+    "LiebPaper3/Finite.lean": 53,
+    "LiebPaper3/MatchingCertificates.lean": 21,
+    "LiebPaper3/RatExact.lean": 54,
+    "LiebPaper3/SimplexCertificates.lean": 59,
+    "LiebPaper3/Spec/Affine.lean": 56,
+    "LiebPaper3/Spec/Cubic.lean": 52,
+    "LiebPaper3/Spec/Matching.lean": 96,
+    "LiebPaper3/Spec/Obstructions.lean": 117,
+    "LiebPaper3/Spec/Simplex.lean": 55,
+    "LiebPaper3/Spec/Tops.lean": 69,
+    "LiebPaper3/Spec/Wreath.lean": 78,
+    "LiebPaper3/SpecGate.lean": 75,
+    "LiebPaper3/WreathCertificates.lean": 104
+  },
+  "public_theorems": 118,
+  "source_sha256": {
+    "LiebPaper3.lean": "a9cc38817739202d78f6514c03e627b7a3992b4eb974dc5b410c998817d7f8ce",
+    "LiebPaper3/AffinePrimes.lean": "5c136d734222bb50ca15beb2f4f7cb2954f7e39c47d0a3a265a39c8f622eb82a",
+    "LiebPaper3/Audit.lean": "e144a069e1ef7e0d3697fba4280553043264e766688833af9d98d53212247aed",
+    "LiebPaper3/Counterexamples.lean": "025ed3db3d7858f88481626f82a829921db0915a7fc01419cd80f9633d81d1a8",
+    "LiebPaper3/Finite.lean": "62e267ba651d1403fe7aea11e89e1093b19adf9bac80425db5df6b706fcfa053",
+    "LiebPaper3/MatchingCertificates.lean": "032b127fcd61de5df260d8e2581088d3ea01cffe063318df4283a1cf8bb5cfc3",
+    "LiebPaper3/RatExact.lean": "1bc53f13e0647ab9137f6652acbd47be92033187906c0bf7c2f4f69754fa7f8a",
+    "LiebPaper3/SimplexCertificates.lean": "2b1c39395cd3988c44f9401e614f6da90658278f9a9a3ae11d1210ca1883ec11",
+    "LiebPaper3/Spec/Affine.lean": "27f0dfcd418e6a41402713cbaf5a4c972f44965902872b00ded7d958304676ea",
+    "LiebPaper3/Spec/Cubic.lean": "f8c163dc04a1321e1c9023f274c714ad19bb727300fd1b4276b8f78a07d55dbd",
+    "LiebPaper3/Spec/Matching.lean": "85032d939ac69ce139391ab465783ca60f83ce3105f0a17a2e290cfbf6bc24f8",
+    "LiebPaper3/Spec/Obstructions.lean": "32cf186018d679feb777bee86e60ec139f4986f80bd808aee37940a031cc0d54",
+    "LiebPaper3/Spec/Simplex.lean": "1e786e00fc9017de6451d0cebd0e6ce2c8a4e4ce8e0da0dcb37007323371ebc3",
+    "LiebPaper3/Spec/Tops.lean": "c5d9192a4efb3f336f5c16d40b7555f027cf4602decb61632dd3d9cc9decb62d",
+    "LiebPaper3/Spec/Wreath.lean": "7c72ed12ccca7d1ade93a228c95d70b3440883e1f60604cb715d71b7ec0d6e93",
+    "LiebPaper3/SpecGate.lean": "dceb7b9f8dd9099bc20b3278c47cdc9d1037b2c9612f76d527ba09e7d65770c4",
+    "LiebPaper3/WreathCertificates.lean": "d0b0d22cd04aac4da469e437d2457e6c4e1c537d5927007126971693c9b4d05b"
+  },
+  "total_lines": 1401
+}
