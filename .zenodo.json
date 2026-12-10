@@ -1,0 +1,48 @@
+{
+  "resource_type": {"id": "publication-preprint"},
+  "title": "Lieb's Permanental Dominance Conjecture for All Supersolvable Subgroups, Hereditary Wreath Transfer, and Non-Giant Primitive Tops",
+  "publication_date": "2026-12-11",
+  "version": "1.0.0",
+  "publisher": "Zenodo",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "name": "Peng, Qian",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [{"scheme": "orcid", "identifier": "0009-0009-2486-2485"}]
+      },
+      "affiliations": []
+    },
+    {
+      "person_or_org": {
+        "type": "personal",
+        "name": "Wu, Peiwei",
+        "given_name": "Peiwei",
+        "family_name": "Wu",
+        "identifiers": [{"scheme": "orcid", "identifier": "0009-0008-3096-1669"}]
+      },
+      "affiliations": []
+    }
+  ],
+  "description": "For every supersolvable subgroup of a symmetric group, in every degree, the permanent of a complex Hermitian positive semidefinite matrix bounds each vector state of every unitary representation. The proof transfers a block-diagonal kernel estimate through a permutation of the cells and establishes the needed local bounds for affine groups of prime degree and for the nine-point wreath action. In degrees five and seven the affine estimate gives a uniform additive gap on correlation matrices. For solvable groups the transfer reduces the problem to transitive actions of degree below 512. Every primitive top of degree at least 2^24 that excludes the alternating group satisfies the transfer criterion. For full wreath products the paper gives a quadratic sufficient condition for the trivial character, a two-block character equivalence and a fixed-rank bound. Orthogonal factors in cells of size two recover Chollet's permanent conjecture. A triple of homogeneous quadratics gives a counterexample to an unrestricted polynomial extension.",
+  "rights": [{"id": "mit"}],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/zxcipo753/lieb-supersolvable-subgroups-and-wreath-dominance",
+      "relation_type": {"id": "issupplementto"}
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25053876",
+      "relation_type": {"id": "references"}
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25058819",
+      "relation_type": {"id": "references"}
+    }
+  ]
+}
